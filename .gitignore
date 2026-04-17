@@ -1,0 +1,16 @@
+# Compiled classes
+*.class
+librasys/WEB-INF/classes/**/*.class
+
+# Temp files
+*.tmp
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.claude/
+
+# OS
+Thumbs.db
+.DS_Store
