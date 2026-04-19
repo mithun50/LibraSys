@@ -12,7 +12,7 @@ public class DBConnection {
 
     private static final String JDBC_URL = "jdbc:mysql://localhost:3306/librasys?useSSL=false&serverTimezone=UTC";
     private static final String JDBC_USERNAME = "root";
-    private static final String JDBC_PASSWORD = "";
+    private static final String JDBC_PASSWORD = ""; // change to your MySQL root password
 
     static {
         try {
